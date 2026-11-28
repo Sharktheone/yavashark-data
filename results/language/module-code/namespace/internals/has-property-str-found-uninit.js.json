@@ -1,1 +1,1 @@
-{"cpu_time":1795000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/has-property-str-found-uninit.js","memory_kb":84336,"duration":1870147}
+{"cpu_time":2675000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/has-property-str-found-uninit.js","memory_kb":84740,"duration":2832609}
