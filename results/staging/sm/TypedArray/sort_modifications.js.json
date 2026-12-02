@@ -1,1 +1,1 @@
-{"cpu_time":4280000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Failed to convert to value\n    at ../../test262/test/staging/sm/TypedArray/sort_modifications.js:51:7\n","path":"../../test262/test/staging/sm/TypedArray/sort_modifications.js","memory_kb":77980,"duration":4576301}
+{"cpu_time":4017000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Failed to convert to value\n    at ../../test262/test/staging/sm/TypedArray/sort_modifications.js:51:7\n","path":"../../test262/test/staging/sm/TypedArray/sort_modifications.js","memory_kb":78376,"duration":4989084}

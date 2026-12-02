@@ -1,1 +1,1 @@
-{"cpu_time":1634000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1458..1466, DeclNotAllowed) }\n","path":"../../test262/test/annexB/language/global-code/if-stmt-else-decl-global-skip-early-err-block.js","memory_kb":85880,"duration":1734532}
+{"cpu_time":2003000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1458..1466, DeclNotAllowed) }\n","path":"../../test262/test/annexB/language/global-code/if-stmt-else-decl-global-skip-early-err-block.js","memory_kb":85648,"duration":2131768}
