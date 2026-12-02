@@ -1,1 +1,1 @@
-{"cpu_time":2698000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Object is not iterable\n    at ../../test262/test/built-ins/Set/prototype/difference/subclass.js:17:1\n","path":"../../test262/test/built-ins/Set/prototype/difference/subclass.js","memory_kb":83204,"duration":2857341}
+{"cpu_time":2280000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Object is not iterable\n    at ../../test262/test/built-ins/Set/prototype/difference/subclass.js:17:1\n","path":"../../test262/test/built-ins/Set/prototype/difference/subclass.js","memory_kb":83072,"duration":2367974}

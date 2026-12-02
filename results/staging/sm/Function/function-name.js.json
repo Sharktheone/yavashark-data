@@ -1,1 +1,1 @@
-{"cpu_time":2658000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Cannot read property 'writable' of undefined\n    at ../../test262/test/staging/sm/Function/function-name.js:41:1\n","path":"../../test262/test/staging/sm/Function/function-name.js","memory_kb":84228,"duration":2814986}
+{"cpu_time":2128000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Cannot read property 'writable' of undefined\n    at ../../test262/test/staging/sm/Function/function-name.js:41:1\n","path":"../../test262/test/staging/sm/Function/function-name.js","memory_kb":83840,"duration":2259152}

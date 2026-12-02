@@ -1,1 +1,1 @@
-{"cpu_time":2729000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Cannot read property 'getReport' of undefined\n    at ../../test262/harness/atomicsHelper.js:29:3\n","path":"../../test262/test/built-ins/Atomics/wait/bigint/value-not-equal.js","memory_kb":83336,"duration":2893298}
+{"cpu_time":2167000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Cannot read property 'getReport' of undefined\n    at ../../test262/harness/atomicsHelper.js:29:3\n","path":"../../test262/test/built-ins/Atomics/wait/bigint/value-not-equal.js","memory_kb":83072,"duration":2288786}

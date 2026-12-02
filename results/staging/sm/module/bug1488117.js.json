@@ -1,1 +1,1 @@
-{"cpu_time":128050000,"status":"CRASH","msg":"\nthread 'main' (6700) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/staging/sm/module/bug1488117.js","memory_kb":61592,"duration":4696003359}
+{"cpu_time":98220000,"status":"CRASH","msg":"\nthread 'main' (6516) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/staging/sm/module/bug1488117.js","memory_kb":63132,"duration":3474931104}
