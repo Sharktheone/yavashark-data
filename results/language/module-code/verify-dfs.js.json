@@ -1,1 +1,1 @@
-{"cpu_time":203776000,"status":"CRASH","msg":"\nthread 'main' (6763) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/language/module-code/verify-dfs.js","memory_kb":68544,"duration":6456914654}
+{"cpu_time":119809000,"status":"CRASH","msg":"\nthread 'main' (6565) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/language/module-code/verify-dfs.js","memory_kb":68664,"duration":3836008078}

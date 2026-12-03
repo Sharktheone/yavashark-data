@@ -1,1 +1,1 @@
-{"cpu_time":2604000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/instn-iee-trlng-comma.js","memory_kb":84628,"duration":2741512}
+{"cpu_time":1855000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/instn-iee-trlng-comma.js","memory_kb":85764,"duration":1941533}

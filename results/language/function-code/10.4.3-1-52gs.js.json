@@ -1,1 +1,1 @@
-{"cpu_time":2563000,"status":"FAIL","msg":"FAIL:\n Sloppy: Uncaught: 'this' had incorrect value!\n    at ../../test262/test/language/function-code/10.4.3-1-52gs.js:22:5\n","path":"../../test262/test/language/function-code/10.4.3-1-52gs.js","memory_kb":84628,"duration":2686703}
+{"cpu_time":1897000,"status":"FAIL","msg":"FAIL:\n Sloppy: Uncaught: 'this' had incorrect value!\n    at ../../test262/test/language/function-code/10.4.3-1-52gs.js:22:5\n","path":"../../test262/test/language/function-code/10.4.3-1-52gs.js","memory_kb":85764,"duration":1990787}

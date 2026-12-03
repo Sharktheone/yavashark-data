@@ -1,1 +1,1 @@
-{"cpu_time":2670000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Value is not an object\n    at ../../test262/test/language/statements/with/12.10-2-2.js:12:5\n","path":"../../test262/test/language/statements/with/12.10-2-2.js","memory_kb":84624,"duration":2803960}
+{"cpu_time":1930000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Value is not an object\n    at ../../test262/test/language/statements/with/12.10-2-2.js:12:5\n","path":"../../test262/test/language/statements/with/12.10-2-2.js","memory_kb":85764,"duration":2016589}

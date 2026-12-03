@@ -1,1 +1,1 @@
-{"cpu_time":3718000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Object is not iterable\n    at ../../test262/test/staging/sm/Map/symbols.js:21:1\n","path":"../../test262/test/staging/sm/Map/symbols.js","memory_kb":78760,"duration":3845017}
+{"cpu_time":3169000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Object is not iterable\n    at ../../test262/test/staging/sm/Map/symbols.js:21:1\n","path":"../../test262/test/staging/sm/Map/symbols.js","memory_kb":79788,"duration":3383045}
