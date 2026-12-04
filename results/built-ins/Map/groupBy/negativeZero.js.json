@@ -1,1 +1,1 @@
-{"cpu_time":2076000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: undefined is not a function\n    at ../../test262/test/built-ins/Map/groupBy/negativeZero.js:27:1\n","path":"../../test262/test/built-ins/Map/groupBy/negativeZero.js","memory_kb":84616,"duration":2163928}
+{"cpu_time":2650000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: undefined is not a function\n    at ../../test262/test/built-ins/Map/groupBy/negativeZero.js:27:1\n","path":"../../test262/test/built-ins/Map/groupBy/negativeZero.js","memory_kb":83832,"duration":2806119}

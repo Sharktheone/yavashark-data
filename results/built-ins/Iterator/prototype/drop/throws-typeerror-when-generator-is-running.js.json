@@ -1,1 +1,1 @@
-{"cpu_time":18924000,"status":"CRASH","msg":"\nthread 'main' (6408) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/built-ins/Iterator/prototype/drop/throws-typeerror-when-generator-is-running.js","memory_kb":60460,"duration":717159476}
+{"cpu_time":30441000,"status":"CRASH","msg":"\nthread 'main' (6637) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/built-ins/Iterator/prototype/drop/throws-typeerror-when-generator-is-running.js","memory_kb":61332,"duration":965952861}
