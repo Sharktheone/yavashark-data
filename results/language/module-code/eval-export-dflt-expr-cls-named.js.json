@@ -1,1 +1,1 @@
-{"cpu_time":2736000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/eval-export-dflt-expr-cls-named.js","memory_kb":85236,"duration":2944316}
+{"cpu_time":1928000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/eval-export-dflt-expr-cls-named.js","memory_kb":85880,"duration":2046746}

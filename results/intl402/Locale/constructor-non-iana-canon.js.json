@@ -1,1 +1,1 @@
-{"cpu_time":3260000,"status":"FAIL","msg":"FAIL:\n Sloppy: RangeError: Invalid language tag: posix\n    at ../../test262/test/intl402/Locale/constructor-non-iana-canon.js:94:5\n","path":"../../test262/test/intl402/Locale/constructor-non-iana-canon.js","memory_kb":81288,"duration":3483414}
+{"cpu_time":2557000,"status":"FAIL","msg":"FAIL:\n Sloppy: RangeError: Invalid language tag: posix\n    at ../../test262/test/intl402/Locale/constructor-non-iana-canon.js:94:5\n","path":"../../test262/test/intl402/Locale/constructor-non-iana-canon.js","memory_kb":81788,"duration":2686200}

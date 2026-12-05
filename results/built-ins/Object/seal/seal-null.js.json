@@ -1,1 +1,1 @@
-{"cpu_time":3163000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Expected object, found Null\n    at seal (../../test262/test/built-ins/Object/seal/seal-null.js:36:18)\n","path":"../../test262/test/built-ins/Object/seal/seal-null.js","memory_kb":84596,"duration":3492661}
+{"cpu_time":1845000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Expected object, found Null\n    at seal (../../test262/test/built-ins/Object/seal/seal-null.js:36:18)\n","path":"../../test262/test/built-ins/Object/seal/seal-null.js","memory_kb":85240,"duration":1969704}

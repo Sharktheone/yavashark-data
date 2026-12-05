@@ -1,1 +1,1 @@
-{"cpu_time":2048000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1199..1207, DeclNotAllowed) }\n","path":"../../test262/test/annexB/language/global-code/if-decl-no-else-global-existing-block-fn-no-init.js","memory_kb":86132,"duration":2199927}
+{"cpu_time":1463000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1199..1207, DeclNotAllowed) }\n","path":"../../test262/test/annexB/language/global-code/if-decl-no-else-global-existing-block-fn-no-init.js","memory_kb":87288,"duration":1602484}

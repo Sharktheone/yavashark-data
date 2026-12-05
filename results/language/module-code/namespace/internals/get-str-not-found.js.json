@@ -1,1 +1,1 @@
-{"cpu_time":2496000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/get-str-not-found.js","memory_kb":85364,"duration":2647913}
+{"cpu_time":1879000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/get-str-not-found.js","memory_kb":86008,"duration":2006254}

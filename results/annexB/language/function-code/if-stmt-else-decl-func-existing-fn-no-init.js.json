@@ -1,1 +1,1 @@
-{"cpu_time":1997000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1074..1082, DeclNotAllowed) }\n","path":"../../test262/test/annexB/language/function-code/if-stmt-else-decl-func-existing-fn-no-init.js","memory_kb":85620,"duration":2187015}
+{"cpu_time":1420000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1074..1082, DeclNotAllowed) }\n","path":"../../test262/test/annexB/language/function-code/if-stmt-else-decl-func-existing-fn-no-init.js","memory_kb":86264,"duration":1526167}
