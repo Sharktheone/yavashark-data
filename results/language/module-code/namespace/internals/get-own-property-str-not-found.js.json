@@ -1,1 +1,1 @@
-{"cpu_time":2004000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/get-own-property-str-not-found.js","memory_kb":85368,"duration":2137505}
+{"cpu_time":2114000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/get-own-property-str-not-found.js","memory_kb":84292,"duration":2227247}

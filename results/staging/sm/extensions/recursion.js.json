@@ -1,1 +1,1 @@
-{"cpu_time":22382000,"status":"CRASH","msg":"\nthread 'main' (6619) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/staging/sm/extensions/recursion.js","memory_kb":61832,"duration":671127160}
+{"cpu_time":24555000,"status":"CRASH","msg":"\nthread 'main' (6544) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/staging/sm/extensions/recursion.js","memory_kb":63340,"duration":1238852638}
