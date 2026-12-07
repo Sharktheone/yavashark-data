@@ -1,1 +1,1 @@
-{"cpu_time":2070000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/ambiguous-export-bindings/namespace-unambiguous-if-export-star-as-from.js","memory_kb":83784,"duration":2192465}
+{"cpu_time":2683000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/ambiguous-export-bindings/namespace-unambiguous-if-export-star-as-from.js","memory_kb":85116,"duration":2829566}
