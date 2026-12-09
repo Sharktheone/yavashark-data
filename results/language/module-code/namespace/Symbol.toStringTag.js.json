@@ -1,1 +1,1 @@
-{"cpu_time":2472000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/Symbol.toStringTag.js","memory_kb":85884,"duration":2587554}
+{"cpu_time":1995000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/Symbol.toStringTag.js","memory_kb":85312,"duration":2115036}

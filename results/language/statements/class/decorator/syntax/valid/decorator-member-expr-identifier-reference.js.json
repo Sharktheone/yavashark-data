@@ -1,1 +1,1 @@
-{"cpu_time":2237000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1226..1231, ExpectedIdent) }\n","path":"../../test262/test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference.js","memory_kb":87160,"duration":2357907}
+{"cpu_time":1533000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1226..1231, ExpectedIdent) }\n","path":"../../test262/test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference.js","memory_kb":87096,"duration":1645137}

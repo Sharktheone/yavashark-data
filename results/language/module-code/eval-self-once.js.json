@@ -1,1 +1,1 @@
-{"cpu_time":2553000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/eval-self-once.js","memory_kb":84860,"duration":2687443}
+{"cpu_time":2084000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/eval-self-once.js","memory_kb":84420,"duration":2176367}

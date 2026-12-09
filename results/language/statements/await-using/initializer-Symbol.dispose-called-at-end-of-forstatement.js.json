@@ -1,1 +1,1 @@
-{"cpu_time":1875000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (2031..2032, Expected(\";\", \"ident\")) }\n","path":"../../test262/test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-forstatement.js","memory_kb":87160,"duration":1991921}
+{"cpu_time":1610000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (2031..2032, Expected(\";\", \"ident\")) }\n","path":"../../test262/test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-forstatement.js","memory_kb":87096,"duration":1701435}

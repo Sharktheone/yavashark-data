@@ -1,1 +1,1 @@
-{"cpu_time":1926000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1580..1588, DeclNotAllowed) }\n","path":"../../test262/test/annexB/language/global-code/if-stmt-else-decl-global-existing-var-update.js","memory_kb":87032,"duration":2060079}
+{"cpu_time":1622000,"status":"PARSE_ERROR","msg":"PARSE_ERROR: Sloppy\nError { error: (1580..1588, DeclNotAllowed) }\n","path":"../../test262/test/annexB/language/global-code/if-stmt-else-decl-global-existing-var-update.js","memory_kb":87096,"duration":1729973}
