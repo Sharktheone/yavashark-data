@@ -1,1 +1,1 @@
-{"cpu_time":1501000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/delete-exported-uninit.js","memory_kb":85712,"duration":1629819}
+{"cpu_time":1933000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/delete-exported-uninit.js","memory_kb":84176,"duration":2043440}

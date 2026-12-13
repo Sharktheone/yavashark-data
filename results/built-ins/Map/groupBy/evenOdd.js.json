@@ -1,1 +1,1 @@
-{"cpu_time":1610000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: undefined is not a function\n    at ../../test262/test/built-ins/Map/groupBy/evenOdd.js:16:1\n","path":"../../test262/test/built-ins/Map/groupBy/evenOdd.js","memory_kb":85460,"duration":1726746}
+{"cpu_time":1992000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: undefined is not a function\n    at ../../test262/test/built-ins/Map/groupBy/evenOdd.js:16:1\n","path":"../../test262/test/built-ins/Map/groupBy/evenOdd.js","memory_kb":83536,"duration":2148561}

@@ -1,1 +1,1 @@
-{"cpu_time":1666000,"status":"FAIL","msg":"FAIL:\n Sloppy: RuntimeError: Not implemented\n    at toLocaleString (../../test262/test/built-ins/Object/S15.2.1.1_A1_T1.js:35:3)\n","path":"../../test262/test/built-ins/Object/S15.2.1.1_A1_T1.js","memory_kb":84704,"duration":1763407}
+{"cpu_time":2212000,"status":"FAIL","msg":"FAIL:\n Sloppy: RuntimeError: Not implemented\n    at toLocaleString (../../test262/test/built-ins/Object/S15.2.1.1_A1_T1.js:35:3)\n","path":"../../test262/test/built-ins/Object/S15.2.1.1_A1_T1.js","memory_kb":82772,"duration":2313218}

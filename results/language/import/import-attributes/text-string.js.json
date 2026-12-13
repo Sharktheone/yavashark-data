@@ -1,1 +1,1 @@
-{"cpu_time":1496000,"status":"FAIL","msg":"FAIL:\n Module: SyntaxError: Error { error: (2..8, ExpectedSemiForExprStmt { expr: 0..1 }) }\n","path":"../../test262/test/language/import/import-attributes/text-string.js","memory_kb":86736,"duration":1614655}
+{"cpu_time":1999000,"status":"FAIL","msg":"FAIL:\n Module: SyntaxError: Error { error: (2..8, ExpectedSemiForExprStmt { expr: 0..1 }) }\n","path":"../../test262/test/language/import/import-attributes/text-string.js","memory_kb":84304,"duration":2102909}

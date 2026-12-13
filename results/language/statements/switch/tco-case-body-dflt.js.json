@@ -1,1 +1,1 @@
-{"cpu_time":20641000,"status":"CRASH","msg":"\nthread 'main' (6277) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/language/statements/switch/tco-case-body-dflt.js","memory_kb":60072,"duration":132730637}
+{"cpu_time":22591000,"status":"CRASH","msg":"\nthread 'main' (6289) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/language/statements/switch/tco-case-body-dflt.js","memory_kb":60292,"duration":437447074}
