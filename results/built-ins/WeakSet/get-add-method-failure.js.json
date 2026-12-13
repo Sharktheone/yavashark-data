@@ -1,1 +1,1 @@
-{"cpu_time":2142000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Value is not an object\n    at ../../test262/test/built-ins/WeakSet/get-add-method-failure.js:26:1\n","path":"../../test262/test/built-ins/WeakSet/get-add-method-failure.js","memory_kb":84492,"duration":2251274}
+{"cpu_time":1549000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Value is not an object\n    at ../../test262/test/built-ins/WeakSet/get-add-method-failure.js:26:1\n","path":"../../test262/test/built-ins/WeakSet/get-add-method-failure.js","memory_kb":85712,"duration":1636681}

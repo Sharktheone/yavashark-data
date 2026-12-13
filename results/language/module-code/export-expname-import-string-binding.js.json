@@ -1,1 +1,1 @@
-{"cpu_time":2021000,"status":"FAIL","msg":"FAIL:\n Module: SyntaxError: Export source is required\n","path":"../../test262/test/language/module-code/export-expname-import-string-binding.js","memory_kb":85388,"duration":2156687}
+{"cpu_time":1606000,"status":"FAIL","msg":"FAIL:\n Module: SyntaxError: Export source is required\n","path":"../../test262/test/language/module-code/export-expname-import-string-binding.js","memory_kb":86864,"duration":1720092}

@@ -1,1 +1,1 @@
-{"cpu_time":2190000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Cannot read property 'get' of undefined\n    at ../../test262/test/staging/sm/ArrayBuffer/getter-name.js:11:1\n","path":"../../test262/test/staging/sm/ArrayBuffer/getter-name.js","memory_kb":84492,"duration":2316010}
+{"cpu_time":1554000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Cannot read property 'get' of undefined\n    at ../../test262/test/staging/sm/ArrayBuffer/getter-name.js:11:1\n","path":"../../test262/test/staging/sm/ArrayBuffer/getter-name.js","memory_kb":85712,"duration":1637462}
