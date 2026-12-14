@@ -1,1 +1,1 @@
-{"cpu_time":2139000,"status":"FAIL","msg":"Test262:AsyncTestFailure:TypeError: Assignment to constant variable\nPASS:\n undefined\n","path":"../../test262/test/language/expressions/async-generator/named-no-strict-reassign-fn-name-in-body.js","memory_kb":81880,"duration":2233219}
+{"cpu_time":2356000,"status":"FAIL","msg":"Test262:AsyncTestFailure:TypeError: Assignment to constant variable\nPASS:\n undefined\n","path":"../../test262/test/language/expressions/async-generator/named-no-strict-reassign-fn-name-in-body.js","memory_kb":81676,"duration":3809240}

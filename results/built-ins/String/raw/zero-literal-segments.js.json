@@ -1,1 +1,1 @@
-{"cpu_time":1978000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: expected object\n    at raw (../../test262/test/built-ins/String/raw/zero-literal-segments.js:9:18)\n","path":"../../test262/test/built-ins/String/raw/zero-literal-segments.js","memory_kb":83664,"duration":2093655}
+{"cpu_time":2042000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: expected object\n    at raw (../../test262/test/built-ins/String/raw/zero-literal-segments.js:9:18)\n","path":"../../test262/test/built-ins/String/raw/zero-literal-segments.js","memory_kb":83332,"duration":2122046}

@@ -1,1 +1,1 @@
-{"cpu_time":2226000,"status":"FAIL","msg":"FAIL:\n Sloppy: RangeError: Expected non-negative number\n    at ../../test262/test/built-ins/DataView/toindex-bytelength-sab.js:49:1\n","path":"../../test262/test/built-ins/DataView/toindex-bytelength-sab.js","memory_kb":83412,"duration":2326689}
+{"cpu_time":2064000,"status":"FAIL","msg":"FAIL:\n Sloppy: RangeError: Expected non-negative number\n    at ../../test262/test/built-ins/DataView/toindex-bytelength-sab.js:49:1\n","path":"../../test262/test/built-ins/DataView/toindex-bytelength-sab.js","memory_kb":83204,"duration":2175536}

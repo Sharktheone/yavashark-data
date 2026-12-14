@@ -1,1 +1,1 @@
-{"cpu_time":97736000,"status":"CRASH","msg":"\nthread 'main' (6695) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/language/module-code/top-level-await/pending-async-dep-from-cycle.js","memory_kb":64132,"duration":3001066587}
+{"cpu_time":98238000,"status":"CRASH","msg":"\nthread 'main' (6553) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/language/module-code/top-level-await/pending-async-dep-from-cycle.js","memory_kb":64448,"duration":3136557944}
