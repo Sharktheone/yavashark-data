@@ -1,1 +1,1 @@
-{"cpu_time":1959000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/delete-non-exported.js","memory_kb":84224,"duration":2035594}
+{"cpu_time":1766000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/delete-non-exported.js","memory_kb":85520,"duration":1855151}

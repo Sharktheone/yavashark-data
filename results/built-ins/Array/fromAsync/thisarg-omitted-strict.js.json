@@ -1,1 +1,1 @@
-{"cpu_time":2026000,"status":"FAIL","msg":"Test262:AsyncTestFailure:TypeError: undefined is not a function\nPASS:\n undefined\n","path":"../../test262/test/built-ins/Array/fromAsync/thisarg-omitted-strict.js","memory_kb":82060,"duration":2111459}
+{"cpu_time":1914000,"status":"FAIL","msg":"Test262:AsyncTestFailure:TypeError: undefined is not a function\nPASS:\n undefined\n","path":"../../test262/test/built-ins/Array/fromAsync/thisarg-omitted-strict.js","memory_kb":82584,"duration":2017365}

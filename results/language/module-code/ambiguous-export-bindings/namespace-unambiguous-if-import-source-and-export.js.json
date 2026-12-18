@@ -1,1 +1,1 @@
-{"cpu_time":2016000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: No such file or directory (os error 2)\n","path":"../../test262/test/language/module-code/ambiguous-export-bindings/namespace-unambiguous-if-import-source-and-export.js","memory_kb":83588,"duration":2113944}
+{"cpu_time":1868000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: No such file or directory (os error 2)\n","path":"../../test262/test/language/module-code/ambiguous-export-bindings/namespace-unambiguous-if-import-source-and-export.js","memory_kb":85136,"duration":1949713}

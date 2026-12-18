@@ -1,1 +1,1 @@
-{"cpu_time":2073000,"status":"FAIL","msg":"FAIL:\n Module: ReferenceError: f2 is not defined\n    at ../../test262/test/language/module-code/instn-named-bndng-fun.js:44:1\n","path":"../../test262/test/language/module-code/instn-named-bndng-fun.js","memory_kb":84100,"duration":2167984}
+{"cpu_time":1730000,"status":"FAIL","msg":"FAIL:\n Module: ReferenceError: f2 is not defined\n    at ../../test262/test/language/module-code/instn-named-bndng-fun.js:44:1\n","path":"../../test262/test/language/module-code/instn-named-bndng-fun.js","memory_kb":85392,"duration":1823214}
