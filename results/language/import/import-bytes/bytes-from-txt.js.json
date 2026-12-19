@@ -1,1 +1,1 @@
-{"cpu_time":1728000,"status":"FAIL","msg":"FAIL:\n Module: SyntaxError: Error { error: (6..11, ExpectedSemiForExprStmt { expr: 0..5 }) }\n","path":"../../test262/test/language/import/import-bytes/bytes-from-txt.js","memory_kb":85264,"duration":1814970}
+{"cpu_time":1971000,"status":"FAIL","msg":"FAIL:\n Module: SyntaxError: Error { error: (6..11, ExpectedSemiForExprStmt { expr: 0..5 }) }\n","path":"../../test262/test/language/import/import-bytes/bytes-from-txt.js","memory_kb":84740,"duration":2055418}

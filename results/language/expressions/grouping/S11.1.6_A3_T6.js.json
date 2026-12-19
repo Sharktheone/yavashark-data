@@ -1,1 +1,1 @@
-{"cpu_time":1729000,"status":"FAIL","msg":"FAIL:\n Sloppy: ReferenceError: x is not defined\n    at ../../test262/test/language/expressions/grouping/S11.1.6_A3_T6.js:12:1\n","path":"../../test262/test/language/expressions/grouping/S11.1.6_A3_T6.js","memory_kb":85520,"duration":1809523}
+{"cpu_time":1950000,"status":"FAIL","msg":"FAIL:\n Sloppy: ReferenceError: x is not defined\n    at ../../test262/test/language/expressions/grouping/S11.1.6_A3_T6.js:12:1\n","path":"../../test262/test/language/expressions/grouping/S11.1.6_A3_T6.js","memory_kb":85504,"duration":2048012}
