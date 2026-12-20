@@ -1,1 +1,1 @@
-{"cpu_time":2113000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: expected object\n    at call (../../test262/test/built-ins/Proxy/apply/trap-is-undefined.js:41:11)\n","path":"../../test262/test/built-ins/Proxy/apply/trap-is-undefined.js","memory_kb":84356,"duration":2218173}
+{"cpu_time":2217000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: expected object\n    at call (../../test262/test/built-ins/Proxy/apply/trap-is-undefined.js:41:11)\n","path":"../../test262/test/built-ins/Proxy/apply/trap-is-undefined.js","memory_kb":85480,"duration":2377412}

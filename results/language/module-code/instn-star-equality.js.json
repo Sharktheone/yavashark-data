@@ -1,1 +1,1 @@
-{"cpu_time":1981000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/instn-star-equality.js","memory_kb":85252,"duration":2096304}
+{"cpu_time":2038000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/instn-star-equality.js","memory_kb":86240,"duration":2154782}
