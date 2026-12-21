@@ -1,1 +1,1 @@
-{"cpu_time":1992000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/set-prototype-of-null.js","memory_kb":86752,"duration":2123645}
+{"cpu_time":1544000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/set-prototype-of-null.js","memory_kb":86536,"duration":1657005}

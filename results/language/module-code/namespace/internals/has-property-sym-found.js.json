@@ -1,1 +1,1 @@
-{"cpu_time":2032000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/has-property-sym-found.js","memory_kb":86752,"duration":2130796}
+{"cpu_time":1514000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/has-property-sym-found.js","memory_kb":86536,"duration":1607978}

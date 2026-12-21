@@ -1,1 +1,1 @@
-{"cpu_time":2069000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/eval-export-dflt-cls-anon.js","memory_kb":86624,"duration":2178567}
+{"cpu_time":1560000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/eval-export-dflt-cls-anon.js","memory_kb":86536,"duration":1648921}

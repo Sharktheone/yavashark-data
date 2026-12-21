@@ -1,1 +1,1 @@
-{"cpu_time":2060000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/object-propertyIsEnumerable-binding-uninit.js","memory_kb":86624,"duration":2158898}
+{"cpu_time":1498000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/object-propertyIsEnumerable-binding-uninit.js","memory_kb":86536,"duration":1598948}

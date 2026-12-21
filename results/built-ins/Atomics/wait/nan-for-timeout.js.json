@@ -1,1 +1,1 @@
-{"cpu_time":2576000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Cannot read property 'getReport' of undefined\n    at ../../test262/harness/atomicsHelper.js:29:3\n","path":"../../test262/test/built-ins/Atomics/wait/nan-for-timeout.js","memory_kb":85484,"duration":2724139}
+{"cpu_time":1641000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Cannot read property 'getReport' of undefined\n    at ../../test262/harness/atomicsHelper.js:29:3\n","path":"../../test262/test/built-ins/Atomics/wait/nan-for-timeout.js","memory_kb":85768,"duration":1725879}

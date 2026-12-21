@@ -1,1 +1,1 @@
-{"cpu_time":2040000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/has-property-str-found-init.js","memory_kb":86496,"duration":2142463}
+{"cpu_time":1485000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/has-property-str-found-init.js","memory_kb":86536,"duration":1564715}
