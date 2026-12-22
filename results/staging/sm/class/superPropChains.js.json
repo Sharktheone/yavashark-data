@@ -1,1 +1,1 @@
-{"cpu_time":16227000,"status":"CRASH","msg":"\nthread 'main' (6549) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/staging/sm/class/superPropChains.js","memory_kb":62324,"duration":661131473}
+{"cpu_time":25788000,"status":"CRASH","msg":"\nthread 'main' (6191) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/staging/sm/class/superPropChains.js","memory_kb":61040,"duration":175060108}

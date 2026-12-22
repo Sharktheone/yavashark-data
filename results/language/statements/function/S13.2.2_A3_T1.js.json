@@ -1,1 +1,1 @@
-{"cpu_time":1500000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: expected object\n    at ../../test262/test/language/statements/function/S13.2.2_A3_T1.js:26:1\n","path":"../../test262/test/language/statements/function/S13.2.2_A3_T1.js","memory_kb":86536,"duration":1597271}
+{"cpu_time":2100000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: expected object\n    at ../../test262/test/language/statements/function/S13.2.2_A3_T1.js:26:1\n","path":"../../test262/test/language/statements/function/S13.2.2_A3_T1.js","memory_kb":84800,"duration":2223320}

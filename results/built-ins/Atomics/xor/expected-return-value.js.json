@@ -1,1 +1,1 @@
-{"cpu_time":1776000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Invalid typed array index\n    at ../../test262/test/built-ins/Atomics/xor/expected-return-value.js:38:1\n","path":"../../test262/test/built-ins/Atomics/xor/expected-return-value.js","memory_kb":84364,"duration":1862755}
+{"cpu_time":2347000,"status":"FAIL","msg":"FAIL:\n Sloppy: TypeError: Invalid typed array index\n    at ../../test262/test/built-ins/Atomics/xor/expected-return-value.js:38:1\n","path":"../../test262/test/built-ins/Atomics/xor/expected-return-value.js","memory_kb":83280,"duration":2474001}

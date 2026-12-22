@@ -1,1 +1,1 @@
-{"cpu_time":1495000,"status":"FAIL","msg":"FAIL:\n Sloppy: ReferenceError: public is not defined\n    at ../../test262/test/language/directive-prologue/10.1.1-31-s.js:17:1\n","path":"../../test262/test/language/directive-prologue/10.1.1-31-s.js","memory_kb":86408,"duration":1580736}
+{"cpu_time":2074000,"status":"FAIL","msg":"FAIL:\n Sloppy: ReferenceError: public is not defined\n    at ../../test262/test/language/directive-prologue/10.1.1-31-s.js:17:1\n","path":"../../test262/test/language/directive-prologue/10.1.1-31-s.js","memory_kb":84800,"duration":2201308}

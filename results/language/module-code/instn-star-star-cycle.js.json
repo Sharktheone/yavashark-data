@@ -1,1 +1,1 @@
-{"cpu_time":50112000,"status":"CRASH","msg":"\nthread 'main' (6534) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/language/module-code/instn-star-star-cycle.js","memory_kb":62324,"duration":1260975254}
+{"cpu_time":101924000,"status":"CRASH","msg":"\nthread 'main' (6201) has overflowed its stack\nfatal runtime error: stack overflow, aborting\n","path":"../../test262/test/language/module-code/instn-star-star-cycle.js","memory_kb":61040,"duration":2991086856}
