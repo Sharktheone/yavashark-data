@@ -1,1 +1,1 @@
-{"cpu_time":2529000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/enumerate-binding-uninit.js","memory_kb":85844,"duration":2694004}
+{"cpu_time":2401000,"status":"FAIL","msg":"FAIL:\n Module: RuntimeError: TODO: handle circular dependencies\n","path":"../../test262/test/language/module-code/namespace/internals/enumerate-binding-uninit.js","memory_kb":85520,"duration":2545967}
